@@ -16,7 +16,6 @@ Assets:
       * price
       * owner
       * forsale (true or false)
-      * price
       * originalPrice
 
 # Participants:
